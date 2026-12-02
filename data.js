@@ -704,6 +704,38 @@ window.ECC_DATA = {
           "ssd": "",
           "cfu": 3
         }
+      ],
+      "secondoB": [
+        {
+          "nome": "Competition and Market Power in Creative Industries: From Gaming to Streaming",
+          "ssd": "ECON-04/A",
+          "cfu": 6
+        },
+        {
+          "nome": "Copyright in the AI Era: European Legal Framework",
+          "ssd": "GIUR-10/A",
+          "cfu": 6
+        },
+        {
+          "nome": "Marketing, Consumption and Audiences in Creative Industries",
+          "ssd": "ECON-07/A",
+          "cfu": 6
+        },
+        {
+          "nome": "Elective Course I",
+          "ssd": "SSD secondo scelta",
+          "cfu": 6
+        },
+        {
+          "nome": "Creative Practice Lab I",
+          "ssd": "SSD da definire",
+          "cfu": 3
+        },
+        {
+          "nome": "Business Lab — Build Your Startup",
+          "ssd": "",
+          "cfu": 3
+        }
       ]
     },
     "anno2": {
@@ -758,19 +790,46 @@ window.ECC_DATA = {
           "cfu": 3
         },
         {
-          "nome": "Behavioral Economics for Creative Markets",
-          "ssd": "ECON-01/A",
+          "nome": "Economic History of Design and Creative Industries",
+          "ssd": "STEC-01/B",
           "cfu": 6
         },
         {
-          "nome": "Competition and Market Power in Creative Industries: From Gaming to Streaming",
-          "ssd": "ECON-04/A",
+          "nome": "Elective Course II",
+          "ssd": "SSD secondo scelta",
           "cfu": 6
         },
         {
           "nome": "Project-based Thesis",
           "ssd": "",
           "cfu": 15
+        }
+      ],
+      "primoB": [
+        {
+          "nome": "Management of Creativity",
+          "ssd": "ECON-07/A",
+          "cfu": 6
+        },
+        {
+          "nome": "Entrepreneurship in Creative Industries",
+          "ssd": "ECON-07/A",
+          "cfu": 6
+        },
+        {
+          "nome": "Strategies and Platforms in Creative Industries",
+          "ssd": "ECON-07/A",
+          "cfu": 6
+        },
+        {
+          "nome": "Economics of the Arts Market",
+          "ssd": "SSD da definire",
+          "cfu": 6
+        },
+        {
+          "nome": "Behavioral Economics for Creative Markets",
+          "ssd": "ECON-01/A",
+          "cfu": 6
         }
       ]
     }
